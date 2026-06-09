@@ -1,0 +1,34 @@
+@if (datosCompletos()) {
+
+<div class="container">
+
+    <div class="card">
+
+        <h2>Confirmación</h2>
+
+        <div class="resumen-item">
+            <span>Nombre: </span>
+            <strong>{{ servicio.estudiante()?.nombre }}</strong>
+        </div>
+
+        <div class="resumen-item">
+            <span>Edad: </span>
+            <strong>{{ servicio.estudiante()?.edad }}</strong>
+        </div>
+
+        <div class="resumen-item">
+            <span>Curso: </span>
+            <strong>{{ servicio.curso()?.curso }}</strong>
+        </div>
+
+    </div>
+
+</div>
+
+} @else {
+
+<div class="card">
+    <p>Información incompleta.</p>
+</div>
+
+}

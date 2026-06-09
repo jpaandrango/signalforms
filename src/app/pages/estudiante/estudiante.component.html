@@ -1,0 +1,17 @@
+<div class="container">
+
+    <div class="card">
+
+        <h2>Datos del estudiante</h2>
+
+        <input [formField]="estudianteForm.nombre" placeholder="Nombre completo">
+
+        <input type="number" [formField]="estudianteForm.edad" placeholder="Edad">
+
+        <button (click)="guardar()" [disabled]="!estudianteModel().nombre || estudianteModel().edad < 16">
+            Continuar
+        </button>
+
+    </div>
+
+</div>
